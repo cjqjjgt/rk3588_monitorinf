@@ -1,0 +1,3 @@
+/home/orangepi/rk3588/build/CMakeFiles/zhi_an_gong_dun.dir
+/home/orangepi/rk3588/build/CMakeFiles/edit_cache.dir
+/home/orangepi/rk3588/build/CMakeFiles/rebuild_cache.dir
